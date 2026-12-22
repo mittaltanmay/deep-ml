@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:49:19.752Z",
+  "generated_at": "2026-12-22T16:50:58.992Z",
   "items": {
     "problem:887": {
       "kind": "problem",
@@ -1381,6 +1381,19 @@
       "path": "math/0054-discounted-return-and-the-geometric-series",
       "first_solved_at": "2026-12-22T16:49:18.440Z",
       "last_pushed_at": "2026-12-22T16:49:18.440Z"
+    },
+    "problem:165": {
+      "kind": "problem",
+      "id": "165",
+      "title": "Compute Discounted Return",
+      "difficulty": "easy",
+      "category": "Reinforcement Learning",
+      "url": "https://www.deep-ml.com/problems/165",
+      "path": "problems/0165-compute-discounted-return",
+      "first_solved_at": "2026-12-22T16:50:57.607Z",
+      "last_pushed_at": "2026-12-22T16:50:57.607Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
