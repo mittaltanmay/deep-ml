@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**110** solved · 90 problems · 2 labs · 18 math · 0 intuition
+**111** solved · 91 problems · 2 labs · 18 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -23,6 +23,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Build Vocabulary from Token List](https://www.deep-ml.com/problems/941) | easy | 2026-11-11 | [solution](problems/0941-build-vocabulary-from-token-list) |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-10-29 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
 | [Calculate Perplexity for Language Models](https://www.deep-ml.com/problems/320) | easy | 2026-11-10 | [solution](problems/0320-calculate-perplexity-for-language-models) |
+| [Calculate the Discounted Return for a Given Trajectory](https://www.deep-ml.com/problems/167) | easy | 2026-12-22 | [solution](problems/0167-calculate-the-discounted-return-for-a-given-trajectory) |
 | [Calculate Vocabulary Size from Token List](https://www.deep-ml.com/problems/953) | easy | 2026-11-11 | [solution](problems/0953-calculate-vocabulary-size-from-token-list) |
 | [Compute Discounted Return](https://www.deep-ml.com/problems/165) | easy | 2026-12-22 | [solution](problems/0165-compute-discounted-return) |
 | [Construct Next-Token Prediction Targets](https://www.deep-ml.com/problems/954) | easy | 2026-11-12 | [solution](problems/0954-construct-next-token-prediction-targets) |
